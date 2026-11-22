@@ -11,11 +11,21 @@ import { AccessibilityPage } from "./pages/AccessibilityPage";
 import { PrivacyPage } from "./pages/PrivacyPage";
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    if (hash) {
+      // Let the new page render first, then jump to the anchored section.
+      const id = decodeURIComponent(hash.slice(1));
+      const frame = requestAnimationFrame(() => {
+        const target = document.getElementById(id);
+        if (target) target.scrollIntoView();
+        else window.scrollTo(0, 0);
+      });
+      return () => cancelAnimationFrame(frame);
+    }
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, hash]);
 
   return null;
 }

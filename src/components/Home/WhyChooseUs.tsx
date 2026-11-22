@@ -11,12 +11,12 @@ export function WhyChooseUs() {
         <div className="text-center mb-16 reveal opacity-0 translate-y-9 transition-all duration-700">
           <div className="flex items-center justify-center gap-3.5 mb-5">
             <span className="w-8 h-px bg-gold" />
-            <span className="text-base 2xl:text-xl uppercase tracking-[0.35em] text-gold">
+            <span className="text-base 3xl:text-xl uppercase tracking-[0.35em] text-gold">
               Why TaekwonMaru
             </span>
             <span className="w-8 h-px bg-gold" />
           </div>
-          <h2 className="font-bebas text-[clamp(2.75rem,6vw,5rem)] leading-[0.95] tracking-[0.03em] text-white">
+          <h2 className="font-bebas text-[clamp(2.75rem,6vw,5rem)] lg:text-[clamp(2.228rem,4.5vw,3.375rem)] 3xl:text-[clamp(2.75rem,6vw,5rem)] leading-[0.95] tracking-[0.03em] text-white">
             Champion-Level
             <br />
             <span className="text-gold">Training</span>
@@ -34,7 +34,7 @@ export function WhyChooseUs() {
                 {item.icon}
               </div>
               <h3 className="font-bebas text-2xl text-white mb-3">{item.title}</h3>
-              <p className="text-base 2xl:text-xl leading-relaxed text-white">{item.desc}</p>
+              <p className="text-base 3xl:text-xl leading-relaxed text-white">{item.desc}</p>
             </div>
           ))}
         </div>

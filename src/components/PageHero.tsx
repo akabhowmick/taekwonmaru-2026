@@ -46,14 +46,14 @@ export function PageHero({
             }`}
           >
             <span className="w-10 h-[1.5px] bg-gold" />
-            <span className="text-base 2xl:text-xl uppercase tracking-[0.35em] text-gold">
+            <span className="text-base 3xl:text-xl uppercase tracking-[0.35em] text-gold">
               {eyebrow}
             </span>
             <span className="w-10 h-[1.5px] bg-gold" />
           </div>
 
           {/* Title */}
-          <h1 className="font-bebas text-[clamp(3.5rem,8vw,6.875rem)] leading-[0.9] text-white mb-6">
+          <h1 className="font-bebas text-[clamp(3.5rem,8vw,6.875rem)] lg:text-[clamp(2.835rem,6.0vw,4.64rem)] 3xl:text-[clamp(3.5rem,8vw,6.875rem)] leading-[0.9] text-white mb-6">
             {title}
           </h1>
 

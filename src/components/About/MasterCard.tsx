@@ -23,7 +23,7 @@ export function MasterCard({ master, delay }: { master: (typeof masters)[number]
 
       {/* Content */}
       <div className="p-6">
-        <p className="text-base 2xl:text-xl uppercase tracking-[0.25em] text-gold mb-1">
+        <p className="text-base 3xl:text-xl uppercase tracking-[0.25em] text-gold mb-1">
           {master.rank}
         </p>
         <h3 className="font-bebas text-2xl text-white mb-1">{master.name}</h3>
@@ -36,7 +36,7 @@ export function MasterCard({ master, delay }: { master: (typeof masters)[number]
           {master.credentials.slice(0, PREVIEW).map((cred, idx) => (
             <li
               key={idx}
-              className="text-base 2xl:text-xl text-white leading-relaxed flex items-start gap-2"
+              className="text-base 3xl:text-xl text-white leading-relaxed flex items-start gap-2"
             >
               <span className="text-gold mt-1">·</span>
               <span>{cred}</span>
@@ -57,7 +57,7 @@ export function MasterCard({ master, delay }: { master: (typeof masters)[number]
                 {master.credentials.slice(PREVIEW).map((cred, idx) => (
                   <li
                     key={idx}
-                    className="text-base 2xl:text-xl text-white leading-relaxed flex items-start gap-2"
+                    className="text-base 3xl:text-xl text-white leading-relaxed flex items-start gap-2"
                   >
                     <span className="text-gold mt-1">·</span>
                     <span>{cred}</span>

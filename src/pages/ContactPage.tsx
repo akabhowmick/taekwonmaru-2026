@@ -48,7 +48,7 @@ export function ContactPage() {
       <section className="py-24 lg:py-32 px-6 lg:px-16 3xl:px-32 bg-navy-mid border-t border-border">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="font-bebas text-[clamp(2.75rem,5vw,4rem)] leading-[0.95] text-white mb-4">
+            <h2 className="font-bebas text-[clamp(2.75rem,5vw,4rem)] lg:text-[clamp(2.228rem,3.75vw,2.7rem)] 3xl:text-[clamp(2.75rem,5vw,4rem)] leading-[0.95] text-white mb-4">
               How to <span className="text-gold">Get Started</span>
             </h2>
           </div>
@@ -64,7 +64,7 @@ export function ContactPage() {
                 </div>
                 <div>
                   <h3 className="font-bebas text-xl text-white mb-2">{step.title}</h3>
-                  <p className="text-base 2xl:text-xl text-white leading-relaxed">{step.desc}</p>
+                  <p className="text-base 3xl:text-xl text-white leading-relaxed">{step.desc}</p>
                 </div>
               </div>
             ))}

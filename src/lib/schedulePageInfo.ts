@@ -1,13 +1,5 @@
+// Dated events and closures live in scheduleChanges.ts; these are the evergreen cards.
 export const events = [
-  {
-    title: "November Events",
-    details: [
-      "11/15 - Championship",
-      "11/16 - School Closed (Long Island Nets Performance)",
-      "11/18 - Normal Wednesday Schedule Resumes",
-      "11/26 - 28 Thanksgiving Break",
-    ],
-  },
   {
     title: "KPOP Dance Class",
     details: [
@@ -19,7 +11,7 @@ export const events = [
   },
   {
     title: "Limited Time Promotion",
-    details: ["$69 for 3 weeks · 2 classes/week", "Includes free TaekwonMaru t-shirt"],
+    details: ["$69 for 2 weeks · 2 classes/week", "Includes free TaekwonMaru t-shirt"],
   },
 ];
 

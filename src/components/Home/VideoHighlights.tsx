@@ -71,11 +71,11 @@ export function VideoHighlights() {
         <div className="mb-16 reveal opacity-0 translate-y-9 transition-all duration-700">
           <div className="flex items-center gap-3.5 mb-5">
             <span className="w-8 h-px bg-gold" />
-            <span className="text-base 2xl:text-xl uppercase tracking-[0.35em] text-gold">
+            <span className="text-base 3xl:text-xl uppercase tracking-[0.35em] text-gold">
               Watch Us Train
             </span>
           </div>
-          <h2 className="font-bebas text-[clamp(2.75rem,6vw,5rem)] leading-[0.95] tracking-[0.03em] text-white">
+          <h2 className="font-bebas text-[clamp(2.75rem,6vw,5rem)] lg:text-[clamp(2.228rem,4.5vw,3.375rem)] 3xl:text-[clamp(2.75rem,6vw,5rem)] leading-[0.95] tracking-[0.03em] text-white">
             See Us In
             <br />
             <span className="text-gold">Action</span>
@@ -106,7 +106,7 @@ export function VideoHighlights() {
                 )}
               </div>
               <div className="p-6 border-t border-border">
-                <span className="text-base 2xl:text-xl uppercase tracking-[0.25em] text-gold">
+                <span className="text-base 3xl:text-xl uppercase tracking-[0.25em] text-gold">
                   {video.label}
                 </span>
                 <h3 className="font-bebas text-white text-xl mt-2">{video.heading}</h3>

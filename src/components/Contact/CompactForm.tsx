@@ -12,15 +12,15 @@ export function CompactTrialForm() {
 
   return (
     <div className="bg-navy/80 backdrop-blur-sm border border-border p-8">
-      <h2 className="font-bebas text-[clamp(2.5rem,4vw,4rem)] leading-[0.9] text-white mb-1">
+      <h2 className="font-bebas text-[clamp(2.5rem,4vw,4rem)] lg:text-[clamp(2.025rem,3.0vw,2.7rem)] 3xl:text-[clamp(2.5rem,4vw,4rem)] leading-[0.9] text-white mb-1">
         Begin Your<br /><span className="text-gold">Journey.</span>
       </h2>
-      <p className="text-base 2xl:text-xl text-white mb-5">$69 trial · Any program · All ages</p>
+      <p className="text-base 3xl:text-xl text-white mb-5">$69 for 2 weeks · Any program · All ages</p>
 
       {submitStatus === "success" && (
         <div
           role="alert"
-          className="bg-green-500/10 border border-green-500/30 text-green-400 p-3 rounded mb-4 text-base 2xl:text-xl"
+          className="bg-green-500/10 border border-green-500/30 text-green-400 p-3 rounded mb-4 text-base 3xl:text-xl"
         >
           Sent! We'll contact you within 24 hours.
         </div>
@@ -28,7 +28,7 @@ export function CompactTrialForm() {
       {submitStatus === "error" && (
         <div
           role="alert"
-          className="bg-red-500/10 border border-red-500/30 text-red-400 p-3 rounded mb-4 text-base 2xl:text-xl"
+          className="bg-red-500/10 border border-red-500/30 text-red-400 p-3 rounded mb-4 text-base 3xl:text-xl"
         >
           Something went wrong. Please try again or call us.
         </div>
@@ -51,7 +51,7 @@ export function CompactTrialForm() {
           <div>
             <label
               htmlFor="compact_student_name"
-              className="block text-base 2xl:text-xl uppercase tracking-wider text-gold mb-1.5"
+              className="block text-base 3xl:text-xl uppercase tracking-wider text-gold mb-1.5"
             >
               Student Name *
             </label>
@@ -60,13 +60,13 @@ export function CompactTrialForm() {
               id="compact_student_name"
               name="student_name"
               required
-              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 2xl:text-xl focus:outline-none focus:border-gold transition-colors"
+              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 3xl:text-xl focus:outline-none focus:border-gold transition-colors"
             />
           </div>
           <div>
             <label
               htmlFor="compact_parent_name"
-              className="block text-base 2xl:text-xl uppercase tracking-wider text-gold mb-1.5"
+              className="block text-base 3xl:text-xl uppercase tracking-wider text-gold mb-1.5"
             >
               Parent Name
               <span className="text-white/60 ml-1">(if under 18)</span>
@@ -75,7 +75,7 @@ export function CompactTrialForm() {
               type="text"
               id="compact_parent_name"
               name="parent_name"
-              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 2xl:text-xl focus:outline-none focus:border-gold transition-colors"
+              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 3xl:text-xl focus:outline-none focus:border-gold transition-colors"
             />
           </div>
         </div>
@@ -91,7 +91,7 @@ export function CompactTrialForm() {
           <div>
             <label
               htmlFor="compact_email"
-              className="block text-base 2xl:text-xl uppercase tracking-wider text-gold mb-1.5"
+              className="block text-base 3xl:text-xl uppercase tracking-wider text-gold mb-1.5"
             >
               Email *
             </label>
@@ -100,13 +100,13 @@ export function CompactTrialForm() {
               id="compact_email"
               name="email"
               required
-              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 2xl:text-xl focus:outline-none focus:border-gold transition-colors"
+              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 3xl:text-xl focus:outline-none focus:border-gold transition-colors"
             />
           </div>
           <div>
             <label
               htmlFor="compact_phone"
-              className="block text-base 2xl:text-xl uppercase tracking-wider text-gold mb-1.5"
+              className="block text-base 3xl:text-xl uppercase tracking-wider text-gold mb-1.5"
             >
               Phone *
             </label>
@@ -117,7 +117,7 @@ export function CompactTrialForm() {
               required
               pattern="[0-9]{10}"
               placeholder="1234567890"
-              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 2xl:text-xl focus:outline-none focus:border-gold transition-colors"
+              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 3xl:text-xl focus:outline-none focus:border-gold transition-colors"
             />
           </div>
         </div>
@@ -133,7 +133,7 @@ export function CompactTrialForm() {
           <div>
             <label
               htmlFor="compact_class_interest"
-              className="block text-base 2xl:text-xl uppercase tracking-wider text-gold mb-1.5"
+              className="block text-base 3xl:text-xl uppercase tracking-wider text-gold mb-1.5"
             >
               Class *
             </label>
@@ -141,7 +141,7 @@ export function CompactTrialForm() {
               id="compact_class_interest"
               name="class_interest"
               required
-              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 2xl:text-xl focus:outline-none focus:border-gold transition-colors"
+              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 3xl:text-xl focus:outline-none focus:border-gold transition-colors"
             >
               {CLASS_OPTIONS.map((option) => (
                 <option key={option} value={option}>
@@ -153,7 +153,7 @@ export function CompactTrialForm() {
           <div>
             <label
               htmlFor="compact_age"
-              className="block text-base 2xl:text-xl uppercase tracking-wider text-gold mb-1.5"
+              className="block text-base 3xl:text-xl uppercase tracking-wider text-gold mb-1.5"
             >
               Student Age *
             </label>
@@ -165,7 +165,7 @@ export function CompactTrialForm() {
               min={2}
               max={99}
               placeholder="e.g. 8"
-              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 2xl:text-xl focus:outline-none focus:border-gold transition-colors"
+              className="w-full bg-navy border border-border text-white px-3 py-2.5 text-base 3xl:text-xl focus:outline-none focus:border-gold transition-colors"
             />
           </div>
         </div>

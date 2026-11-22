@@ -20,7 +20,7 @@ export function ProgramsMarquee() {
             {items.map((item) => (
               <span
                 key={item}
-                className="font-bebas text-base 2xl:text-xl tracking-[0.15em] text-navy px-10"
+                className="font-bebas text-base 3xl:text-xl tracking-[0.15em] text-navy px-10"
               >
                 {item} <span className="text-navy/40">·</span>
               </span>
