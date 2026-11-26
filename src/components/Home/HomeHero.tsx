@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { PromoCard } from "@/components/Home/PromoCard";
@@ -91,17 +92,17 @@ export function HomeHero() {
       </div>
 
       {/* ── Row 2: trust bar — in normal flow, no overlap ─────── */}
-      <div className="relative z-10 hidden md:flex flex-wrap items-center gap-6 lg:gap-12 border-t border-border px-6 lg:px-16 3xl:px-32 py-7 lg:py-5 3xl:py-7">
+      <div className="relative z-10 hidden md:flex md:flex-wrap lg:flex-nowrap items-center justify-between gap-6 lg:gap-4 3xl:gap-8 border-t border-border px-6 lg:px-16 3xl:px-32 py-7 lg:py-5 3xl:py-7">
         {trustStats.map((stat, i) => (
-          <>
-            {i > 0 && <div key={`divider-${i}`} className="hidden md:block w-px h-10 bg-border" />}
-            <div key={stat.label} className="flex flex-col gap-1">
+          <Fragment key={stat.label}>
+            {i > 0 && <div className="hidden md:block w-px h-10 bg-border" />}
+            <div className="flex flex-col gap-1">
               <span className="font-bebas text-4xl text-gold leading-none">{stat.value}</span>
-              <span className="text-base 3xl:text-xl uppercase tracking-[0.2em] text-white">
+              <span className="whitespace-nowrap text-sm xl:text-base 3xl:text-xl uppercase tracking-[0.1em] xl:tracking-[0.15em] 3xl:tracking-[0.2em] text-white">
                 {stat.label}
               </span>
             </div>
-          </>
+          </Fragment>
         ))}
       </div>
     </section>
