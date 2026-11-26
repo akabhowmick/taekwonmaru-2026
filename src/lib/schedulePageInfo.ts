@@ -4,9 +4,10 @@ export const events = [
     title: "KPOP Dance Class",
     details: [
       "Friday 6:45–7:45 PM",
-      "A20 LITE - Neon",
+      "RIIZE - Insomnia (Challenge Version)",
+      "NSYNC - I Want You Back (Challenge Version)",
       "Saturday 1:30–2:20 PM",
-      "A20 SOUL - Super Star",
+      "JYT - Which One (Challenge Version)",
     ],
   },
   {
