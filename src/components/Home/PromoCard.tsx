@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import logo from "@/assets/tkd-logo.png";
 
 /**
- * Horizontal "Back to School" promo card for the hero.
+ * Horizontal "Starting Package" promo card for the hero.
  * Rebuilt in code from the portrait flyer so it can sit wide on desktop.
  * Offer: $69 for 2 weeks, 2 classes per week, free t-shirt.
  */
@@ -10,7 +10,7 @@ export function PromoCard() {
   return (
     <Link
       to="/contact"
-      aria-label="Back to School promotion: $69 for 2 weeks, 2 classes per week, includes a free t-shirt. Book your trial"
+      aria-label="Starting Package: $69 for 2 weeks, 2 classes per week, includes a free t-shirt. Book your trial"
       className="group relative block w-full overflow-hidden rounded-xl bg-[#f8f7f3] shadow-[0_20px_60px_rgba(0,0,0,0.35)] transition-transform hover:-translate-y-1"
     >
       {/* brush-corner accents, echoing the flyer */}
@@ -34,15 +34,14 @@ export function PromoCard() {
           </div>
 
           <h2 className="mt-5 font-bebas leading-[0.82] text-navy">
-            <span className="block -skew-x-6 text-[5rem] lg:text-[3.75rem] xl:text-[5rem] 3xl:text-[6rem]">Back</span>
-            <span className="block text-2xl tracking-[0.2em] 3xl:text-4xl">to</span>
-            <span className="block -skew-x-6 text-[5rem] lg:text-[3.75rem] xl:text-[5rem] text-martial-red 3xl:text-[6rem]">
-              School
+            <span className="block -skew-x-6 text-[4rem] lg:text-[3rem] xl:text-[4rem] 3xl:text-[5rem]">Starting</span>
+            <span className="block -skew-x-6 text-[4rem] lg:text-[3rem] xl:text-[4rem] text-martial-red 3xl:text-[5rem]">
+              Package
             </span>
           </h2>
 
           <p className="mt-3 inline-block -skew-x-6 bg-navy px-5 py-1 font-bebas text-3xl tracking-[0.1em] text-white 3xl:text-4xl">
-            Promotion
+            Trial Offer
           </p>
         </div>
 
