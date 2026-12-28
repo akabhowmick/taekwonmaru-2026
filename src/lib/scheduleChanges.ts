@@ -105,6 +105,13 @@ export const scheduleChanges: ScheduleChange[] = [
     banner: "No classes",
   },
   {
+    id: "weather-issues",
+    kind: "closed",
+    title: "School",
+    dates: ["2026-12-28"],
+    banner: "No classes due to the severe weather conditions",
+  },
+  {
     id: "new-year-break",
     kind: "closed",
     title: "New Year's Break",
@@ -214,8 +221,6 @@ export function getBannerChanges(today: Date = new Date()): ScheduleChange[] {
   // Events and month-long notices (e.g. a paused class) live on the schedule page, not here.
   return getUpcomingChanges(today).filter(
     (c) =>
-      c.kind !== "event" &&
-      !c.pausesClass &&
-      c.dates.some((d) => d >= todayISO && d <= horizonISO),
+      c.kind !== "event" && !c.pausesClass && c.dates.some((d) => d >= todayISO && d <= horizonISO),
   );
 }
